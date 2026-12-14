@@ -1,0 +1,42 @@
+{
+  "name": "portable-skills-cli",
+  "version": "0.1.0",
+  "description": "Install an agent skill once and use it in every coding agent. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "keywords": [
+    "agent-skills",
+    "skill-md",
+    "agents-md",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli"
+  ],
+  "bin": {
+    "portable-skills-cli": "lib/cli.js"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "format": "biome check --write .",
+    "check": "biome check . && tsc --noEmit && vitest run",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "tsup": "9.0.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
